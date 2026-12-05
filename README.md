@@ -2,9 +2,7 @@
 
 Dashboard en **Streamlit** que comunica, para una audiencia no técnica, los resultados del análisis exploratorio de datos (EDA) de la **Global Power Plant Database** del World Resources Institute (WRI).
 
-> 🔗 **Dashboard publicado:** \[PEGAR AQUÍ LA URL DE STREAMLIT COMMUNITY CLOUD\]
-
-Captura del dashboard
+> 🔗 **Dashboard publicado:** https://dashboard-centrales-electricas-5dk9crzxl7n9hriksysfsw.streamlit.app/
 
 ## Descripción del proyecto
 
