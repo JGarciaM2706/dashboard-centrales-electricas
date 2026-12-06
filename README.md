@@ -1,10 +1,8 @@
-# ⚡ Centrales eléctricas del mundo: dashboard interactivo
+# Centrales eléctricas del mundo: dashboard interactivo
 
 Dashboard en **Streamlit** que comunica, para una audiencia no técnica, los resultados del análisis exploratorio de datos (EDA) de la **Global Power Plant Database** del World Resources Institute (WRI).
 
-> 🔗 **Dashboard publicado:** https://dashboard-centrales-electricas-5dk9crzxl7n9hriksysfsw.streamlit.app/
-
-![Captura del dashboard](capturas/dashboard.png)
+> **Dashboard publicado:** https://dashboard-centrales-electricas-5dk9crzxl7n9hriksysfsw.streamlit.app/
 
 ## Descripción del proyecto
 
