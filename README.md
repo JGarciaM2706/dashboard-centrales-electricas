@@ -22,16 +22,6 @@ El análisis busca responder tres preguntas: **qué tipos de centrales eléctric
 4. **La capacidad nueva por año creció:** de ~40 GW/año en los años 90 a ~112 GW/año entre 2005 y 2015 (máximo de 141,7 GW en 2015). La caída posterior es muy probablemente un efecto de los datos (base de 2018), no un freno real.
 5. **Límites de los datos.** El 47,8 % de las centrales no tiene año de puesta en servicio y la generación real está casi vacía, por lo que se analizó la capacidad instalada.
 
-## Estructura del repositorio
-
-```
-├── app.py                              # Código principal del dashboard
-├── global_power_plant_database.csv     # Dataset (WRI)
-├── requirements.txt                    # Dependencias
-├── README.md                           # Este documento
-└── capturas/
-    └── dashboard.png                   # Captura del dashboard funcionando
-```
 
 ## Instalación y ejecución local
 
